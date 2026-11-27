@@ -1,0 +1,7 @@
+Package: visoraseo
+Type: Project
+Title: Visor integrado del servicio publico de aseo
+Version: 4.0.0
+Description: Visor territorial de cobertura de encuestas y visitas.
+Imports: shiny
+Encoding: UTF-8
